@@ -1,9 +1,9 @@
 <?xml version="1.0"?>
 <package>
-
-	<name>slam3d_db</name>
+	<!-- while cmake exported this as slam3d_db, colcon tracks this as slam-slam3d_databases -->
+	<name>slam-slam3d_databases</name>
 	<version>1.0.0</version>
-	<description>Generic framework for graph based SLAM in 3-dimensional space - Databasea</description>
+	<description>Generic framework for graph based SLAM in 3-dimensional space - Databases</description>
 	<author email="steffen.planthaber@dfki.de">Steffen Planthaber</author>
 	<maintainer email="steffen.planthaber@dfki.de">Steffen Planthaber</maintainer>
 
